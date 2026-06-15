@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "小红书卡片生成器",
+  "version": "1.1.0",
+  "version_name": "1.1.0-beta",
+  "description": "将网页文章一键转为小红书图文卡片，5 套高级视觉风格 + AI 智能插画，导出 1080×1440px PNG",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://openrouter.ai/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup/index.html",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

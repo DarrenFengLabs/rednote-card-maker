@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Local Claude Code tooling / settings
+.claude/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
